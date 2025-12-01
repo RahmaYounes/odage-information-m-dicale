@@ -1,12 +1,78 @@
 [
-    {
-        "code": "R509",
-        "name": "Fièvre, sans précision",
-        "definition": "Élévation anormale de la température corporelle sans cause précise identifiée."
-    },
-    {
-        "code": "I959",
-        "name": "Hypotension, sans précision",
-        "definition": "Pression artérielle anormalement basse, sans qu'une cause spécifique soit identifiée."
-    }
+  {
+    "code": "248152002",
+    "name": "Femme",
+    "definition": "Personne de sexe féminin."
+  },
+  {
+    "code": "133936004",
+    "name": "Adulte",
+    "definition": "Personne ayant atteint l'âge adulte."
+  },
+  {
+    "code": "386661006",
+    "name": "Fièvre",
+    "definition": "Élévation anormale de la température corporelle."
+  },
+  {
+    "code": "45007003",
+    "name": "Hypotension",
+    "definition": "Pression artérielle inférieure aux valeurs normales."
+  },
+  {
+    "code": "279039007",
+    "name": "Douleurs dorsales",
+    "definition": "Douleur localisée dans la région du dos."
+  },
+  {
+    "code": "45326000",
+    "name": "Douleur de l'épaule droite",
+    "definition": "Douleur ressentie dans la région de l'épaule droite."
+  },
+  {
+    "code": "271593001",
+    "name": "Chute accidentelle",
+    "definition": "Événement imprévu entraînant une perte d’équilibre et une chute."
+  },
+  {
+    "code": "34018005",
+    "name": "Maladie de Crohn",
+    "definition": "Maladie inflammatoire chronique du tube digestif."
+  },
+  {
+    "code": "80146002",
+    "name": "Résection intestinale",
+    "definition": "Ablation chirurgicale d’une portion de l’intestin."
+  },
+  {
+    "code": "26629001",
+    "name": "Syndrome du grêle court",
+    "definition": "Trouble de malabsorption causé par la réduction importante de la longueur de l’intestin grêle."
+  },
+  {
+    "code": "127491008",
+    "name": "Jéjunostomie",
+    "definition": "Création chirurgicale d’un orifice reliant le jéjunum à la surface abdominale."
+  },
+  {
+    "code": "386725007",
+    "name": "Température corporelle élevée",
+    "definition": "Valeur de la température corporelle supérieure aux limites normales."
+  },
+  {
+    "code": "298060002",
+    "name": "Hospitalisations multiples",
+    "definition": "Multiples admissions répétées dans un établissement de santé."
+  },
+  {
+    "code": "8310-5",
+    "name": "Température corporelle",
+    "definition": "Mesure de la température interne du corps."
+  },
+  {
+    "code": "85354-9",
+    "name": "Panel de pression artérielle",
+    "definition": "Ensemble de mesures comprenant la pression artérielle systolique et diastolique."
+  }
 ]
+

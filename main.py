@@ -22,22 +22,27 @@ visualize_entities(text, true_entities, pred_entities)
 
 
 ######### Partie 2 : Similarité sémantique et mapping #########
-# terms = load_json(NOMENCLATURE_PATH)
+# Chargement de la nomenclature SNOMED+LOINC
+terms = load_json(NOMENCLATURE_PATH)
 
-# # Calcul du matching
-# results, similarity_matrix = match_entities(
-#     entities=pred_json["entities"],
-#     terms=terms,
-#     top_k=3
-# )
+# Calcul du matching (top 3 codes les plus proches par entité détectée)
+results, similarity_matrix = match_entities(
+    entities=pred_json["entities"],
+    terms=terms,
+    top_k=3
+)
 
-# df = display_similarity_matrix(
-#     entities=pred_json["entities"], terms=terms, similarity_matrix=similarity_matrix)
+# Construction d'un DataFrame lisible pour la matrice de similarité
+df = display_similarity_matrix(
+    entities=pred_json["entities"],
+    terms=terms,
+    similarity_matrix=similarity_matrix
+)
 
-
-# plt.figure(figsize=(20, 15))  # Increase width and height
-# sns.heatmap(df, annot=True, fmt=".2f", cmap="YlGnBu")
-# plt.xticks(rotation=45, ha='right')  # Rotate x-axis labels
-# plt.yticks(rotation=0)  # Keep y-axis labels horizontal
-# plt.tight_layout()  # Adjust layout so labels don’t get cut off
-# plt.savefig(f"{OUTPUT_DIR}/similarity_heatmap.png", dpi=300)
+# Heatmap de la similarité
+plt.figure(figsize=(20, 15))
+sns.heatmap(df, annot=True, fmt=".2f", cmap="YlGnBu")
+plt.xticks(rotation=45, ha='right')
+plt.yticks(rotation=0)
+plt.tight_layout()
+plt.savefig(f"{OUTPUT_DIR}/similarity_heatmap.png", dpi=300)
